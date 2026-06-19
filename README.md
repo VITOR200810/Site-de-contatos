@@ -30,7 +30,7 @@ Para que os botões de contato enviem as mensagens diretamente para a sua conta,
 2. Localize a tag `<script>` no final do documento.
 3. Altere o valor da variável `NUMERO_WHATSAPP` para o seu número real (com o código do país + DDD). Exemplo:
    ```javascript
-   const NUMERO_WHATSAPP = "5511999998888";
+   const NUMERO_WHATSAPP = "11933191194";
    ```
 4. Salve o arquivo e atualize o navegador.
 
